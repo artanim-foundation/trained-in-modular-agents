@@ -1,0 +1,24 @@
+{
+    "name": "ModularAgentsEnvs.Runtime",
+    "rootNamespace": "",
+    "references": [
+        "GUID:85e0054f8e64b47309646d35f8851f81",
+        "GUID:42675ddec8c314cf08d17ee0f6f5e5a5",
+        "GUID:bf1449d1ee3a8ce41ba02f19e167cefb",
+        "GUID:62e270fc6ccbe61c59f510a8e31d067c",
+        "GUID:97b95f856ad17db4e855cd960cd3170f",
+        "GUID:046f0e164cbb19645a71b4fc344ee91a",
+        "GUID:63a57c8b658089e49a173b0f0c4870a7"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        ""
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

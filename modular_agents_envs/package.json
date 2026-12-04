@@ -1,0 +1,11 @@
+{
+  "name": "com.github.modular-agents.envs",
+  "displayName": "Modular Agents Envs",
+  "version": "0.1.0",
+  "unity": "6.3",
+  "description": "Humanoid examples trained with Modular Agents",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "com.unity.ml-agents": "2.2.1"
+  }
+}
